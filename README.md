@@ -1,4 +1,4 @@
-# Indian Crime SQL Analysis
+🇮🇳 Indian Crime SQL Analysis
 This repository presents a data-driven exploration of crime patterns across India using SQL. The insights are compiled into a structured PowerPoint presentation that blends technical rigor with visual storytelling. The project demonstrates how SQL can be leveraged to extract, analyze, and communicate complex public safety data in a clear and actionable format.
 
 🎯 Purpose
@@ -9,9 +9,8 @@ The goal of this project is to:
 - Evaluate police deployment and case resolution efficiency
 - Showcase SQL as a powerful tool for public data analysis
 
-
-📌 Project Objective
-To analyze Indian crime data using SQL queries and present key findings through a visual narrative. The project aims to:
+📌 Project Objectives
+This project aims to:
 - Identify crime hotspots and temporal trends
 - Understand victim demographics and crime categories
 - Evaluate law enforcement response and case resolution rates
@@ -26,10 +25,12 @@ To analyze Indian crime data using SQL queries and present key findings through 
 |  |  | 
 |  |  | 
 
+
+
 🛠️ Technologies Used
-- SQL: Core language for querying and transforming crime datasets
-- PowerPoint: Used to present insights in a clean, narrative format
-- Excel / Power BI (optional): For data prep and supplementary visualizations
+- SQL – Core language for querying and transforming crime datasets
+- PowerPoint – Used to present insights in a clean, narrative format
+- Excel / Power BI (optional) – For data prep and supplementary visualizations
 
 📁 Repository Contents
 |  |  | 
@@ -38,10 +39,10 @@ To analyze Indian crime data using SQL queries and present key findings through 
 
 
 🚀 How to Use
-- Clone or download the repository.
-- Open the .pptx file in Microsoft PowerPoint or Google Slides.
-- Review each slide for SQL logic, visual insights, and analytical conclusions.
-- Use the queries and findings to build your own dashboards, reports, or case studies.
+- Clone or download the repository
+- Open the .pptx file in Microsoft PowerPoint or Google Slides
+- Review each slide for SQL logic, visual insights, and analytical conclusions
+- Use the queries and findings to build your own dashboards, reports, or case studies
 
 🎓 Learning Outcomes
 By exploring this project, you’ll gain:
@@ -60,9 +61,10 @@ Feel free to:
 Rasul Khan A
 📍 Villupuram, Tamil Nadu, India
 🎓 B.Sc. Mathematics, Annamalai University
-🧠 Data Analyst | BI Developer | SQL Enthusiast | SQL Developer | Tableau Developer
+🧠 Data Analyst | BI Developer | SQL Enthusiast | Tableau Developer
 🌐 Fluent in Tamil, Urdu, Hindi, and English
 🔗 LinkedIn Profile
 
 📄 License
-This project is released under the MIT License. Feel free to use, modify, and share with attribution.
+This project is released under the MIT License.
+Feel free to use, modify, and share with attribution.
